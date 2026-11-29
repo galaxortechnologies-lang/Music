@@ -58,7 +58,8 @@ jobs:
             :lrclib:testDebugUnitTest \
             :kugou:testDebugUnitTest \
             :paxsenixlyrics:testDebugUnitTest \
-            :shazamkit:testUniversalGmsDebugUnitTest
+            :shazamkit:testUniversalGmsDebugUnitTest \
+            :app:testUniversalGmsDebugUnitTest
 
       - name: Build Debug APK
         env:
