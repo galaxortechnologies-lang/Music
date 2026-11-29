@@ -5,6 +5,11 @@
 
 ---
 
+
+## Automated Debug APK releases
+
+Every successful `main` build runs the **Android CI** workflow. After tests pass and the Universal GMS Debug APK is validated with application ID `com.nigutu.app`, the workflow publishes a prerelease containing `Nigutu-debug.apk`. Download the latest verified build from [GitHub Releases](https://github.com/galaxortechnologies-lang/Music/releases). Pull requests run CI but do not publish releases. Manual builds can be started from **Actions → Android CI → Run workflow**.
+
 ## Overview
 
 Nigutu delivers a clean, ad-free music listening experience powered by a modular 22-module Kotlin & Jetpack Compose architecture, offline downloads, synchronized word-by-word lyrics, Music DNA track insights, environment-aware music recognition, USB DAC bit-perfect audio DSP, and Chromecast/Listen Together support.
