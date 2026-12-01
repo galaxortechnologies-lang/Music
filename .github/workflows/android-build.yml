@@ -93,7 +93,7 @@ jobs:
           echo "version_name=${VERSION_NAME:-1.4.7}" >> "$GITHUB_OUTPUT"
 
       - name: Upload Nigutu Debug APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Nigutu-Debug-APK
           path: Nigutu-debug.apk
@@ -102,7 +102,7 @@ jobs:
 
       - name: Upload Test Reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Nigutu-Test-Reports
           path: "**/build/reports/tests/**"
@@ -145,7 +145,7 @@ jobs:
 
       - name: Upload Signed Release APK (when built)
         if: ${{ steps.signing_config.outputs.enabled == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Nigutu-Release-APK
           path: app/build/outputs/apk/universalGms/release/*.apk
